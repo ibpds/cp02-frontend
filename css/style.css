@@ -1,0 +1,236 @@
+@font-face {
+    font-family: Elms-Sans;
+    src: url(../fonts/Elms_Sans/static/ElmsSans-Regular.ttf)
+}
+
+@font-face {
+    font-family: Turret-Road;
+    src: url(../fonts/Turret_Road/TurretRoad-Regular.ttf)
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --branco: #e7eaee;
+    --cinza: #d4d4d5;
+    --azul-claro: #62a6ff;
+    --azul: #1666d0;
+    --azul-escuro: #145dbb;
+    --grafite: #26303e;
+    --sombra-grafite: #64799a;
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: var(--branco);
+}
+
+body {
+    font-family: Elms-Sans;
+}
+
+.div-botoes {
+    display: flex; 
+    flex-direction: row;
+    gap: 20px;
+}
+
+.btn{
+    margin-top: 20px;
+    text-decoration: none;
+    padding: 14px 28px;
+    display: inline-block;
+    transition: 0.3s ease;
+}
+
+.btn-saiba-mais{
+    background-color: transparent;
+    color: var(--azul);
+    border: 1.5px solid var(--cinza);
+}
+
+.btn-saiba-mais:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 0 20px rgba(0,0,0,0.04);
+}
+
+.btn-nossas-solucoes{
+    background-color: var(--azul);
+    color: var(--branco);
+}
+
+.btn-nossas-solucoes:hover{
+    background-color: var(--azul-escuro);
+    transform: translateY(-2px);
+    box-shadow: 0 0 20px rgba(22, 102, 208, 0.2);
+}
+
+.img-header {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 30px;
+}
+
+p, h4 {
+    color: var(--grafite);
+}
+
+h4 {
+    font-size: 2.9dvh;
+}
+
+p {
+    font-size: 2.8dvh;
+}
+
+h1 {
+    color: var(--azul);
+    font-family: Turret-Road;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 7dvh;
+}
+
+.div-hero, .div-info {
+    width: 100%;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.text-hero, .text-info {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.img-hero, .img-info {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-cards {
+    background-color: var(--grafite);
+    height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.text-areacard {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.subtitle-areacard {
+    color: var(--branco);
+}
+
+.title-areacard {
+    font-family: Turret-Road;
+    color: var(--azul-claro);
+}
+
+.cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 30px
+}
+
+.card-item {
+    background-color: var(--cinza);
+    box-shadow: 0.2px 0.2px 40px var(--sombra-grafite);
+    width: 30%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+
+}
+
+.img-card {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.title-card {
+    margin: 10px;
+    font-size: 3.2dvh;
+    color: var(--azul);
+}
+
+.text-card {
+    color: var(--grafite);
+    text-align: center;
+}
+
+.informacoes {
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100dvh - 100px);
+}
+
+.img-informacao {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 30px;
+}
+
+.lista-ia {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    list-style: none;
+}
+
+.lista-ia li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--grafite);
+    font-size: 1rem;
+}
+
+.lista-ia ion-icon {
+    font-size: 2.8dvh;
+    color: var(--azul);
+    background-color: var(--branco);
+    padding: 4px;
+    border-radius: 50%;
+    box-shadow: 0 0 15px rgba(22, 102, 208, 0.15);
+    flex-shrink: 0;
+}
+
+.footer{
+    background-color: var(--grafite);
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nomes p{
+    color: var(--branco)
+}
